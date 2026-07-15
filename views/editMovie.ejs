@@ -1,0 +1,92 @@
+<%- include("partials/header") %>
+
+<h2 class="mb-4">Edit Movie</h2>
+
+<form
+action="/edit/<%= movie._id %>"
+method="POST"
+enctype="multipart/form-data">
+
+<div class="mb-3">
+
+<label>Movie Title</label>
+
+<input
+type="text"
+name="title"
+class="form-control"
+value="<%= movie.title %>"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>Genre</label>
+
+<input
+type="text"
+name="genre"
+class="form-control"
+value="<%= movie.genre %>"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>Release Year</label>
+
+<input
+type="number"
+name="year"
+class="form-control"
+value="<%= movie.year %>"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>Rating</label>
+
+<input
+type="number"
+name="rating"
+min="1"
+max="10"
+class="form-control"
+value="<%= movie.rating %>"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>Current Poster</label>
+
+<br>
+
+<img
+src="/uploads/<%= movie.poster %>"
+width="150"
+class="mb-3">
+
+<input
+type="file"
+name="poster"
+class="form-control">
+
+</div>
+
+<button class="btn btn-primary">
+Update Movie
+</button>
+
+<a href="/" class="btn btn-secondary">
+Cancel
+</a>
+
+</form>
+
+<%- include("partials/footer") %>
