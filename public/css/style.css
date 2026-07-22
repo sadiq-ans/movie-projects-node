@@ -1,0 +1,26 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.movie-image {
+    height: 350px;
+    object-fit: cover;
+}
+
+.card-body h4 {
+    font-weight: bold;
+}
+
+.btn {
+    margin-right: 5px;
+}
